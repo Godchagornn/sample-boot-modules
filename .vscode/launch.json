@@ -8,6 +8,20 @@
             "type": "java",
             "name": "App",
             "request": "launch",
+            "mainClass": "th.camt.App",
+            "projectName": "web-service"
+        },
+        {
+            "type": "java",
+            "name": "TestApplication",
+            "request": "launch",
+            "mainClass": "lab.camt.TestApplication",
+            "projectName": "domain-model"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
             "mainClass": "th.mfu.App",
             "projectName": "web-service"
         },
